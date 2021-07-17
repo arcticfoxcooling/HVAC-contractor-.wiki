@@ -6,10 +6,10 @@ Our experts offer the best conditioning service in Florida. We serve the entire 
 
 **Services that we offer:** 
 
-•  AC Installation, Air Conditioning Installation & Replacement
-•  Air Conditioning Installation
-•  Air Conditioning Maintenance & Service
-•  Ductless HVAC
+* AC Installation, Air Conditioning Installation & Replacement
+* Air Conditioning Installation
+* Air Conditioning Maintenance & Service
+* Ductless HVAC
 
 [**Arctic Fox Cooling Services**](https://arcticfoxcooling.com/) Inc Company AC Repair experts have years of experience in this field. Get in touch with us for a reliable, timely, and quality service. We ensure 100% satisfaction to our customers with excellent, reliable, top-rated service in Homestead, FL, and Sunrise, FL.
 
