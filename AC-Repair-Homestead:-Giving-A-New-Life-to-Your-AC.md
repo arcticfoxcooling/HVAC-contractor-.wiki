@@ -22,10 +22,10 @@ The regular AC repair Homestead service avoids having to spend a lot of money on
 
 Arctic Fox Cooling. Why? Just because of the reasons like:
 
-● Offer confronts on calls
-● Available 24-hour emergency service
-● Budget-friendly pricing
-● 100% customer satisfaction
-● Team of experienced technicians
+* Offer confronts on calls
+* Available 24-hour emergency service
+* Budget-friendly pricing
+* 100% customer satisfaction
+* Team of experienced technicians
 
 This list keeps on going as we offer the best AC repair services in Homestead. So, don't worry about AC repair services, trust the experts and connect with [**_Arctic Fox Cooling_**](https://arcticfoxcooling.com/)!
