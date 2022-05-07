@@ -1,4 +1,4 @@
-Arctic Fox Cooling provides high-quality maintenance and repair services. We will meet all of your heating and cooling needs in Homestead. We are a leading [a_**ir conditioner maintenance**_](https://arcticfoxcooling.com/air-conditioning-maintenance-service/) in Homestead service company that specializes in meeting all of your ac requirements. 
+Arctic Fox Cooling provides high-quality maintenance and repair services. We will meet all of your heating and cooling needs in Homestead. We are a leading [_**air conditioner maintenance**_](https://arcticfoxcooling.com/air-conditioning-maintenance-service/) in Homestead service company that specializes in meeting all of your ac requirements. 
 
 Any issues may resolve immediately by our professionals of air conditioner maintenance in Homestead. Our contractors have received expert training. Please ask any questions you have concerning your unit's repairs before we authorize next-step services.
 
