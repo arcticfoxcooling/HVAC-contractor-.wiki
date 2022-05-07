@@ -6,4 +6,4 @@ We can set up future maintenance appointments for your business ac system. This 
 
 Call us to arrange an appointment with one of our commercial ac experts. Also, call us to speak with one of our sales professionals about model possibilities. We are here to address your queries that you may have.
 
-Our highly experienced team will provide you with planned (regular) maintenance, or any ac needs linked to the other services. Our technicians understand and value the importance of safeguarding your family's or employees' comfort. [_**Call us**_](786-270-1710) now!
+Our highly experienced team will provide you with planned (regular) maintenance, or any ac needs linked to the other services. Our technicians understand and value the importance of safeguarding your family's or employees' comfort. Call us now!
